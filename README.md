@@ -42,6 +42,15 @@ This project was developed during a workshop using a provided base code and data
 4. The system checks the required hand sign sequence.
 5. Once the correct sequence is completed, the app triggers a matching visual effect.
 
+## Model File (Important)
+
+The model file (`best.pt`) is not included in this repository.
+
+To run this project:
+1. Create a folder named `model`
+2. Place your model file inside:
+   model/best.pt
+
 ## Project Structure
 
 ```text
